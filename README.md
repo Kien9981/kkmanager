@@ -12,20 +12,21 @@ Chi phí: ~260 token cố định mỗi chat + `STATUS.md` (≤30 dòng) ở d�
 
 Yêu cầu: Claude Code (CLI, desktop app, hoặc IDE extension).
 
-1. Giải nén bộ này vào một thư mục cố định (đừng để trong Downloads rồi xoá; plugin đọc file từ đây).
-2. Mở terminal trong thư mục đó, chạy:
+**Cách 1, từ GitHub (khuyên dùng, cập nhật dễ):**
 
 ```bash
-claude plugin marketplace add "$PWD"
+claude plugin marketplace add Kien9981/kkmanager
 claude plugin install kkmanager@kk-local
 ```
 
-3. Mở chat mới. Gõ `/pm-kickoff <ý tưởng dự án>` trong thư mục dự án của bạn.
+**Cách 2, từ file zip:** giải nén vào một thư mục cố định (plugin đọc file từ đây, đừng xoá), mở terminal trong thư mục đó rồi chạy `claude plugin marketplace add "$PWD"` và lệnh install như trên.
+
+Xong thì mở chat mới, gõ `/pm-kickoff <ý tưởng dự án>` trong thư mục dự án của bạn.
 
 **Dùng nhiều tài khoản Claude / Paseo** (mỗi provider có `CLAUDE_CONFIG_DIR` riêng): cài thêm cho từng thư mục cấu hình:
 
 ```bash
-CLAUDE_CONFIG_DIR=~/.claude-khac claude plugin marketplace add "$PWD"
+CLAUDE_CONFIG_DIR=~/.claude-khac claude plugin marketplace add Kien9981/kkmanager
 CLAUDE_CONFIG_DIR=~/.claude-khac claude plugin install kkmanager@kk-local
 ```
 
@@ -42,6 +43,7 @@ Hoặc cứ nói tự nhiên: "tiếp theo làm gì?", "tình hình dự án sao
 ## Cập nhật / gỡ
 
 ```bash
+claude plugin marketplace update kk-local
 claude plugin update kkmanager@kk-local
 claude plugin uninstall kkmanager@kk-local
 ```
