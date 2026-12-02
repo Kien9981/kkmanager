@@ -1,0 +1,53 @@
+# KKmanager: AI Project Manager cho Claude Code
+
+Một "PM" sống cùng dự án dài hạn (thiết kế cho game và asset 3D, dùng được cho dự án khác). Bạn là sếp, PM:
+- giữ trạng thái dự án trong thư mục `.pm/` (tầm nhìn, roadmap, backlog, quyết định, bài học);
+- tự nạp tình hình vào đầu mỗi chat, đề xuất việc tiếp theo và việc nào chạy song song;
+- việc rẻ thì làm luôn, việc đắt hoặc mơ hồ thì hỏi làm rõ theo vòng (mỗi câu kèm khuyến nghị);
+- phản biện khi yêu cầu lệch mục tiêu; báo cáo định kỳ.
+
+Chi phí: ~260 token cố định mỗi chat + `STATUS.md` (≤30 dòng) ở dự án có `.pm/`.
+
+## Cài đặt
+
+Yêu cầu: Claude Code (CLI, desktop app, hoặc IDE extension).
+
+1. Giải nén bộ này vào một thư mục cố định (đừng để trong Downloads rồi xoá; plugin đọc file từ đây).
+2. Mở terminal trong thư mục đó, chạy:
+
+```bash
+claude plugin marketplace add "$PWD"
+claude plugin install kkmanager@kk-local
+```
+
+3. Mở chat mới. Gõ `/pm-kickoff <ý tưởng dự án>` trong thư mục dự án của bạn.
+
+**Dùng nhiều tài khoản Claude / Paseo** (mỗi provider có `CLAUDE_CONFIG_DIR` riêng): cài thêm cho từng thư mục cấu hình:
+
+```bash
+CLAUDE_CONFIG_DIR=~/.claude-khac claude plugin marketplace add "$PWD"
+CLAUDE_CONFIG_DIR=~/.claude-khac claude plugin install kkmanager@kk-local
+```
+
+## Cách dùng
+
+| Lệnh | Làm gì |
+|---|---|
+| `/pm-kickoff <ý tưởng>` | Nghiên cứu lĩnh vực, hỏi làm rõ, tạo `.pm/`, hỏi nhịp báo cáo và đặt lịch |
+| `/pm-next` | Chọn việc tiếp theo, chỉ ra việc chạy song song được |
+| `/pm-report` | Viết báo cáo vào `.pm/reports/` |
+
+Hoặc cứ nói tự nhiên: "tiếp theo làm gì?", "tình hình dự án sao rồi?".
+
+## Cập nhật / gỡ
+
+```bash
+claude plugin update kkmanager@kk-local
+claude plugin uninstall kkmanager@kk-local
+```
+
+## Tuỳ biến
+
+Sửa luật trong `kkmanager/skills/pm/SKILL.md`, quy trình trong `kkmanager/skills/pm/references/`, mẫu `.pm/` trong `references/templates/`. Thiết kế gốc: `DESIGN.md`. Nghiên cứu các framework tương tự: `research/`.
+
+License: MIT.

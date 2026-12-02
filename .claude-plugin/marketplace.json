@@ -1,0 +1,12 @@
+{
+  "name": "kk-local",
+  "owner": { "name": "KKK" },
+  "description": "KKmanager - AI Project Manager cho Claude Code",
+  "plugins": [
+    {
+      "name": "kkmanager",
+      "source": "./kkmanager",
+      "description": "AI Project Manager sống cùng dự án dài hạn (game, asset 3D)."
+    }
+  ]
+}
