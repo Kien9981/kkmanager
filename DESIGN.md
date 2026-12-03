@@ -63,3 +63,10 @@ Agent Teams (còn thử nghiệm), đồng bộ GitHub Issues, dashboard, nhiề
 3. Dùng thử khoảng 1–2 tuần, gom các chỗ vướng, rồi sửa lên v0.2.
 
 *Nguồn ý tưởng: research/2026-12-02_AI-PM-landscape.md*
+
+## v0.2 (03/12/2026): chia ca
+
+- Chế độ tuỳ chọn theo dự án: **ca sếp** bàn và chốt quyết định (`/pm-giao-ca`), **ca AI** chạy liền mạch không chờ sếp (ưu tiên Paseo `paseo run --no-wait`), bàn giao bằng `/pm-nhan-ca`. Chi tiết: `kkmanager/skills/pm/references/shift.md`.
+- Việc giao ca được phải đủ 3 điều kiện: rõ, quay lại được, kiểm được.
+- **Gom việc theo mức ảnh hưởng** (áp dụng cả ngoài chế độ ca): việc định hướng hoặc phụ thuộc gu sếp thì làm 1 mẫu và đặt checkpoint chờ duyệt; việc độc lập hoặc đã có mẫu duyệt thì gom lô lớn. PM tự quyết số việc gom.
+- Ca AI gặp chỗ cần quyết thì ghi vào "Chờ sếp" rồi chạy việc khác; fail 3 lần thì gác; giới hạn mặc định 5–8 việc mỗi ca.

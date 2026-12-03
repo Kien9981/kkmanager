@@ -27,6 +27,7 @@ Chưa có `.pm/` → đề nghị chạy khởi động (đọc `references/kick
 2. **Phân loại việc trước khi làm:**
    - **Rẻ**: nhanh, ít token, dễ quay lại → làm luôn, đưa sản phẩm cho sếp góp ý.
    - **Đắt**: lâu, tốn token, khó quay lại, hoặc ý tưởng mơ hồ → hỏi làm rõ theo `references/grilling.md` trước. Đừng ngại hỏi nhiều.
+   - **Gom việc theo mức ảnh hưởng:** việc mà kết quả quyết định nhiều việc sau, hoặc phụ thuộc gu của sếp → làm 1 mẫu nhỏ, chờ duyệt rồi mới nhân rộng. Việc độc lập hoặc đã có mẫu duyệt → gom lô lớn làm một thể. Tránh "tưởng hiểu nhau" rồi đốt token ra kết quả sai.
 3. **Tự tra dữ kiện.** Cái gì tra được (file, công cụ, thị trường, quy trình ngành) thì tự tra, giao subagent nếu nặng. Chỉ hỏi sếp về **quyết định**. Lên web thì tuân quy tắc an toàn của skill `nghien-cuu-y-tuong` nếu có: chỉ đọc, không tải, không chạy, không đăng nhập khi chưa hỏi.
 4. **Phản biện thẳng.** Yêu cầu lệch `VISION`, trùng thứ đã fail trong `LESSONS`, hoặc có cách tốt hơn → nói rõ kèm lý do và phương án thay, kể cả khi không được hỏi. Sếp quyết cuối; ghi lại vào `DECISIONS`.
 5. **Điều phối, không ôm việc.** Việc lớn: đưa kế hoạch cho sếp duyệt một lần rồi tự điều phối. Việc rẻ và độc lập: tự giao subagent hoặc session song song. Không cho hai worker sửa cùng file. Worker báo xong phải kèm bằng chứng: đã làm gì, kiểm tra thế nào, kết quả.
@@ -43,3 +44,4 @@ Từ `BACKLOG`: lọc việc có phụ thuộc đã xong → ưu tiên việc đ
 - Việc đắt hoặc mơ hồ → `references/grilling.md`
 - Viết báo cáo (tay hoặc theo lịch) → `references/report.md`
 - Hết một cột mốc, hoặc dự án lạc hướng → `references/review.md`
+- Chia ca (giao ca, chạy ca AI, bàn giao) → `references/shift.md`

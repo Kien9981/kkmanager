@@ -25,6 +25,9 @@ Hỏi sếp muốn báo cáo bao lâu một lần (khuyến nghị: hằng tuầ
 - Có công cụ Scheduled tasks (`create_scheduled_task`) → tạo task chạy trong thư mục dự án với prompt: "Dùng skill pm, viết báo cáo định kỳ theo references/report.md".
 - Không có → nhắc sếp gõ `/pm-report` theo nhịp, hoặc đề xuất `/schedule`.
 
+## Bước 6: Chế độ chia ca (tuỳ chọn)
+Giới thiệu ngắn: ca sếp bàn và chốt, ca AI chạy liền mạch (xem `shift.md`). Hỏi sếp có bật không. Khuyến nghị bật khi dự án có nhiều việc lặp lại hoặc dễ kiểm tự động (ví dụ sản xuất asset hàng loạt). Ghi "Chế độ ca: bật/tắt" vào `STATUS`. Bật sau lúc nào cũng được.
+
 ## Khung giai đoạn tham khảo (chỉnh theo kết quả nghiên cứu)
 
 **Game từ ý tưởng tới kiếm tiền:** Concept và nghiên cứu thị trường → Kiểm chứng (prototype nhỏ, test với người chơi, trang store hoặc wishlist) → Vertical slice → Production (content, asset, hệ thống) → Chuẩn bị ra mắt (store page, marketing, build, chứng nhận nền tảng) → Soft launch hoặc Early Access → Launch → LiveOps và kiếm tiền (cập nhật, sự kiện, phân tích số liệu).
