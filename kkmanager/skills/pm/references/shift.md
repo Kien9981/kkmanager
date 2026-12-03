@@ -18,9 +18,9 @@
    - Sai một việc mà phải làm lại nhiều việc khác → việc đó cần checkpoint.
 4. **Viết `.pm/SHIFT.md`** theo mẫu `templates/SHIFT.md`: hàng đợi (spec, tiêu chí xong, cách kiểm, phụ thuộc, checkpoint), giới hạn ca (mặc định 5–8 việc), điều kiện dừng. Đọc lại tóm tắt cho sếp chốt.
 5. **Bật ca AI:**
-   - Có Paseo (`paseo` chạy được): `paseo run --no-wait --provider <provider sếp chọn> --title "Ca AI <ngày>" --cwd <thư mục dự án> "Dùng skill pm, chạy ca AI theo references/shift.md mục 2"`. Ghi agent ID vào `SHIFT.md`.
+   - Có Paseo (`paseo` chạy được): `paseo run --no-wait --provider <provider sếp chọn> [--mode bypassPermissions] --title "Ca AI <ngày>" --cwd <thư mục dự án> "Dùng skill pm, chạy ca AI theo references/shift.md mục 2"`. Ghi agent ID vào `SHIFT.md`.
    - Không có Paseo: mở một session nền với cùng prompt, hoặc dùng Scheduled task chạy 1 lần.
-   - Nhắc sếp: ca AI không có người bấm duyệt quyền. Sếp chọn chế độ quyền phù hợp; PM không tự bật chế độ bỏ qua quyền.
+   - **Quyền ca AI:** theo dòng "Quyền ca AI" trong `STATUS`. Ghi `bypass` → thêm `--mode bypassPermissions`, không hỏi lại. Chưa có → hỏi sếp một lần rồi ghi vào `STATUS`. Khi bypass, các điều cấm ở mục 2 chỉ còn là luật tự giác, nên ca AI luôn làm trên nhánh hoặc worktree riêng để dễ quay lại.
 
 ## 2. Ca AI (không có sếp)
 

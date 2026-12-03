@@ -1,6 +1,6 @@
 {
   "name": "kkmanager",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "AI Project Manager sống cùng dự án dài hạn: giữ trạng thái trong .pm/, đề xuất việc tiếp theo, phản biện, giao việc song song, báo cáo định kỳ.",
   "author": { "name": "KKK" },
   "license": "MIT"

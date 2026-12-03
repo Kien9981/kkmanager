@@ -26,7 +26,7 @@ Hỏi sếp muốn báo cáo bao lâu một lần (khuyến nghị: hằng tuầ
 - Không có → nhắc sếp gõ `/pm-report` theo nhịp, hoặc đề xuất `/schedule`.
 
 ## Bước 6: Chế độ chia ca (tuỳ chọn)
-Giới thiệu ngắn: ca sếp bàn và chốt, ca AI chạy liền mạch (xem `shift.md`). Hỏi sếp có bật không. Khuyến nghị bật khi dự án có nhiều việc lặp lại hoặc dễ kiểm tự động (ví dụ sản xuất asset hàng loạt). Ghi "Chế độ ca: bật/tắt" vào `STATUS`. Bật sau lúc nào cũng được.
+Giới thiệu ngắn: ca sếp bàn và chốt, ca AI chạy liền mạch (xem `shift.md`). Hỏi sếp có bật không. Khuyến nghị bật khi dự án có nhiều việc lặp lại hoặc dễ kiểm tự động (ví dụ sản xuất asset hàng loạt). Ghi "Chế độ ca: bật/tắt" vào `STATUS`. Bật sau lúc nào cũng được. Nếu bật, hỏi luôn "Quyền ca AI": `bypass` (chạy không cần duyệt, sếp chỉ duyệt kết quả cuối) hay `hỏi`; ghi vào `STATUS`.
 
 ## Khung giai đoạn tham khảo (chỉnh theo kết quả nghiên cứu)
 
